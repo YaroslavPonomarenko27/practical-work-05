@@ -38,13 +38,13 @@ SELECT schema_name FROM information_schema.schemata;
 ## 3. Скріншоти підключення та результатів
 
 ### Підключення через `psql`
-![Підключення та запити у psql](./psql.png)
+![Підключення та запити у psql](../psql.png)
 
 ### Підключення через `pgAdmin`
-![Підключення та запити у pgAdmin](./pgadmin.png)
+![Підключення та запити у pgAdmin](../pgadmin.png)
 
 ### Підключення через `DBeaver`
-![Підключення та запити у DBeaver](./dbeaver.png)
+![Підключення та запити у DBeaver](../dbeaver.png)
 
 ---
 
